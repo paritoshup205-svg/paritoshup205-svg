@@ -3,9 +3,21 @@
 🎓 CSE'28 @ Ramdeobaba University, Nagpur  
 💻 Java | DSA | Full-Stack Web Dev  
 🌱 Currently learning: Data Structures & Algorithms in Java  
-📫 Connect: [LinkedIn](www.linkedin.com/in/
-paritosh-upadhyay-548481334
-)
+📫 Connect: [LinkedIn](https://www.linkedin.com/in/paritosh-upadhyay-548481334)
+
+## 🚀 Featured Projects
+
+| Project | What it is | Tech |
+| --- | --- | --- |
+| [Distributed Key-Value Store](https://github.com/paritoshup205-svg/distributed-kv-store) 🚧 | Consistent hashing with virtual nodes; networking and replication are next | Java |
+| [User Management CRUD](https://github.com/paritoshup205-svg/User-Management-CRUD) | Create, view, update and delete users | Express, MongoDB, EJS |
+| [Notes App](https://github.com/paritoshup205-svg/express-notes-app) | File-based notes manager | Node.js, Express, EJS |
+| [Snake Game](https://github.com/paritoshup205-svg/javascript-snake-game) | Classic game with saved high score | JavaScript |
+
+## 🧩 Problem Solving
+
+- [Java DSA Journey](https://github.com/paritoshup205-svg/Java-DSA-Journey): concepts and practice by topic
+- [LeetCode Solutions](https://github.com/paritoshup205-svg/leetcode-problems): my Java solutions
 
 ## 🛠️ Tech Stack
 
